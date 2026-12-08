@@ -13,7 +13,7 @@ function OurWork() {
 
   const projects = [
     { id: 1, title: "Indian Soldier", category: "Metal Work" , image: "/Sipahi.jpeg" },
-    { id: 2, title: "Avantika Bai", category: "Fibre Work" ,image: "/avantika_4k_cropped.webp"},
+    { id: 2, title: "Avantika Bai", category: "Fibre Work" ,image: "/avantika.jpeg"},
     { id: 3, title: "Traditional Clay Art", category: "Clay Work" , image: "/DadiClay.jpeg"},
     { id: 4, title: "Bhole Baba", category: "Paper Mache" , image: "/BholeBaba.jpeg"},
     { id: 5, title: "Portrait", category: "Portrait Sculptures" , image: "/scult.jpeg"},
@@ -28,7 +28,7 @@ function OurWork() {
     { id: 14, title: "Lord Krishna ji", category: "Fibre Work" , image: "/Krishnaji.jpeg"},
     { id: 15, title: "Bheem Rao Ambedkar", category: "Portrait Sculptures" , image: "/bheem.jpeg"},
     { id: 16, title: "Custom Sculture", category: "Portrait Sculptures" , image: "/pagdiClay.jpeg"},
-    { id: 17, title: "Asoka Istham", category: "Fibre Work" , image: "/ashoke.jpeg"},
+    { id: 17, title: "Ashoka Istham", category: "Fibre Work" , image: "/ashoke.jpeg"},
     { id: 18, title: "Saraswati Mata", category: "Clay Work" , image: "/BadiSaraswati.jpeg"},
     { id: 19, title: "Saraswati Mata", category: "Fibre Work" , image: "/saraswati.jpeg"},
     { id: 20, title: "Ram ji", category: "Paper Mache" , image: "/Ramji.jpeg"},

@@ -44,11 +44,11 @@ function About() {
           </p>
 
           <h1 className="font-orbitron text-3xl sm:text-5xl md:text-6xl font-bold">
-            ABOUT <span className="text-yellow-500">AAKAR</span>
+            ABOUT <span className="text-yellow-500">RP</span>
           </h1>
 
           <p className="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto mt-6 sm:mt-8 leading-7 sm:leading-8">
-            Every sculpture begins with an idea. At Aakar Art Studio,
+            Every sculpture begins with an idea. At RP Art Studio,
             we transform those ideas into meaningful works of art through
             creativity, dedication and craftsmanship.
           </p>
@@ -67,7 +67,7 @@ function About() {
 
             <img
               src="/Story2.png"
-              alt="Aakar Art Studio Artist"
+              alt="RP Art Studio Artist"
               className="w-full h-full object-obtain scale-100"
             />
 
@@ -86,7 +86,7 @@ function About() {
             </h2>
 
             <p className="text-gray-400 text-sm sm:text-base leading-7 sm:leading-8 mt-6 sm:mt-8">
-              Aakar Art Studio is a creative sculpture studio focused
+              RP Art Studio is a creative sculpture studio focused
               on transforming imagination into artistic creations.
               We work with different materials to bring unique ideas
               to life.

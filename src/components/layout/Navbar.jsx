@@ -40,14 +40,14 @@ function Navbar() {
               <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl border border-amber-400/50 flex items-center justify-center bg-amber-400/10">
 
                 <span className="text-amber-400 text-xl sm:text-2xl font-bold">
-                  A
+                  RP
                 </span>
 
               </div>
 
               <div>
                 <h1 className="text-white text-base sm:text-lg font-bold tracking-widest font-orbitron">
-                  AAKAR
+                  RP
                 </h1>
 
                 <p className="text-[8px] sm:text-[9px] text-amber-400 tracking-[0.35em]">

@@ -64,7 +64,7 @@ function Home() {
         <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center">
           <div className="text-center lg:text-left min-w-0">
             <p className="text-yellow-500 tracking-[3px] sm:tracking-[5px] text-xs sm:text-sm mb-5">
-              WELCOME TO AAKAR ART STUDIO
+              WELCOME TO RP ART STUDIO
             </p>
 
             <h1 className="font-orbitron text-3xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight">
@@ -130,7 +130,7 @@ function Home() {
             </h2>
 
             <p className="text-gray-400 text-sm sm:text-base leading-7 sm:leading-8 mt-6 sm:mt-8">
-              Aakar Art Studio is dedicated to creating unique sculptures and
+              RP Art Studio is dedicated to creating unique sculptures and
               artistic pieces. We work with different materials and techniques
               to turn ideas into meaningful artwork.
             </p>
